@@ -12,3 +12,7 @@ Synced GitKraken Issue Tracking [Board](https://app.gitkraken.com/glo/board/Xkr3
 
 ![image](https://user-images.githubusercontent.com/37005498/74696304-b32d1880-51bc-11ea-9d49-596686be95cc.png)
 
+## Time Management
+GitKraken Glo Calendar and Timeline
+
+![image](https://user-images.githubusercontent.com/37005498/74755137-4fe0cc00-5238-11ea-9392-10570f03a179.png)
