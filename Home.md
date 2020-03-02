@@ -2,4 +2,4 @@ Welcome to the semester-project-group-3 wiki!
 
 * Iteration 1 [Here](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Iteration-1)
 
-* Iteration 2 [Here]
+* Iteration 2 [Here](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Iteration-2)
