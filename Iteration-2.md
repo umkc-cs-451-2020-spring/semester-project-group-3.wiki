@@ -18,3 +18,8 @@ GitKraken Glo Calendar, Timeline and Dashboard
 ![image](https://user-images.githubusercontent.com/37005498/75728295-fbfccb00-5cac-11ea-9fb7-d6c69827aa5f.png)
 ![image](https://user-images.githubusercontent.com/37005498/75728320-0ae37d80-5cad-11ea-8b49-8472e20d6c3a.png)
 ![image](https://user-images.githubusercontent.com/37005498/75728348-19ca3000-5cad-11ea-98d1-b7218547d767.png)
+
+## Architecture Descriptions
+
+![image](https://user-images.githubusercontent.com/37005498/75846890-38aaee00-5da3-11ea-9cb4-30e745fae7b1.png)
+![image](https://user-images.githubusercontent.com/37005498/75846913-4791a080-5da3-11ea-904e-85f99cb2bde9.png)
