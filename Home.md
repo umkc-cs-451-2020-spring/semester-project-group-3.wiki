@@ -1,7 +1,8 @@
 ### Welcome to our wiki!
+
 Please use the sidebar on the right to navigate to our documentation and screenshots.
 
-Feel free to visit out [project board](https://app.gitkraken.com/glo/board/XkmNbHV7egARLGI1) while you're here!
+_We are currently under construction_
 
 ---
 | About | User Guide | Technical Doc | Community | Testing Plan |
