@@ -1,5 +1,5 @@
 ### Welcome to the our wiki!
-Please use the sidebar on the right to navigate to our documentation and screenshots for each iteration.
+Please use the sidebar on the right to navigate to our documentation and screenshots.
 
 ---
 | About | User Guide | Technical Doc | Community | Testing Plan |
