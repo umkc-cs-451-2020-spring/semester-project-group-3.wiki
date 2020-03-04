@@ -2,7 +2,7 @@
 
 Please use the sidebar on the right to navigate to our documentation and screenshots.
 
-_We are currently under construction_
+_We are currently under construction._
 
 ---
 | About | User Guide | Technical Doc | Community | Testing Plan |
