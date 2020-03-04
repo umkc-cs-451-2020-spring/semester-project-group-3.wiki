@@ -1,4 +1,4 @@
-# [Home](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Home)
+## [Home](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Home)
 * [Iteration 1](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Iteration-1)
 
 * [Iteration 2](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Iteration-2)
