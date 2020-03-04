@@ -1,5 +1,6 @@
 ### Welcome to our wiki!
 Please use the sidebar on the right to navigate to our documentation and screenshots.
+Feel free to visit out [project board]() while you're here!
 
 ---
 | About | User Guide | Technical Doc | Community | Testing Plan |
