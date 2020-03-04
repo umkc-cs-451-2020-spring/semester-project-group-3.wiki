@@ -1,4 +1,4 @@
-### Welcome to the our wiki!
+### Welcome to our wiki!
 Please use the sidebar on the right to navigate to our documentation and screenshots.
 
 ---
