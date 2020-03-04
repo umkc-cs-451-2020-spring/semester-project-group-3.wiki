@@ -1,1 +1,1 @@
-For questions or concerns please click [here](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Contact-Us)
+For questions or concerns, please click [here](https://github.com/umkc-cs-451-2020-spring/semester-project-group-3/wiki/Contact-Us).
