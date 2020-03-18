@@ -6,7 +6,7 @@
 ## Issue Tracking
 GitKraken Glo Kanban [Board](https://app.gitkraken.com/glo/board/XkmNbHV7egARLGI1)
 
-![image](https://user-images.githubusercontent.com/37005498/75728185-b8a25c80-5cac-11ea-81e9-21c0eef34bcb.png)
+![image](https://user-images.githubusercontent.com/37005498/76985927-fa6b0e00-690e-11ea-9775-1791259b349d.png)
 
 Synced GitKraken Issue Tracking [Board](https://app.gitkraken.com/glo/board/Xkr3LQ6McgARA4RT)
 
@@ -15,9 +15,9 @@ Synced GitKraken Issue Tracking [Board](https://app.gitkraken.com/glo/board/Xkr3
 ## Time Management
 GitKraken Glo Calendar, Timeline and Dashboard
 
-![image](https://user-images.githubusercontent.com/37005498/75728295-fbfccb00-5cac-11ea-9fb7-d6c69827aa5f.png)
-![image](https://user-images.githubusercontent.com/37005498/75728320-0ae37d80-5cad-11ea-8b49-8472e20d6c3a.png)
-![image](https://user-images.githubusercontent.com/37005498/75728348-19ca3000-5cad-11ea-98d1-b7218547d767.png)
+![image](https://user-images.githubusercontent.com/37005498/76986038-21c1db00-690f-11ea-9f80-926eeab1a150.png)
+![image](https://user-images.githubusercontent.com/37005498/76985976-09ea5700-690f-11ea-9782-d45a8671e016.png)
+![image](https://user-images.githubusercontent.com/37005498/76986097-330ae780-690f-11ea-8b5f-de4b3851dd53.png)
 
 ## Architecture Descriptions
 
