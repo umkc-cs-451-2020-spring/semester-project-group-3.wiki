@@ -10,7 +10,7 @@
 
 * Leadership
 * Database setup and integration
-* 
+* Project planning
 
 ---
 
@@ -30,7 +30,7 @@
 
 * Testing Lead
 * Testing plan
-* 
+* Risk Management
 
 ---
 
