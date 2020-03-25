@@ -5,7 +5,7 @@
 
 ## Project Manager
 
-### Landon Volkmann
+### `Landon Volkmann`
 **Contributions**
 
 * Leadership
@@ -16,7 +16,7 @@
 
 ## Developers
 
-### Samuel Feye
+### `Samuel Feye`
 **Contributions**
 
 * Organization Lead
@@ -25,7 +25,7 @@
 
 ---
 
-### Reed Heinrich
+### `Reed Heinrich`
 **Contributions**
 
 * Testing Lead
@@ -34,7 +34,7 @@
 
 ---
 
-### Connor Larson
+### `Connor Larson`
 **Contributions**
 
 * Lead Developer
@@ -43,7 +43,7 @@
 
 ---
 
-### Tayler Singleton
+### `Tayler Singleton`
 **Contributions**
 
 * Documentation Lead
