@@ -1,6 +1,6 @@
 ### Welcome to our wiki!
 
-Please use the sidebar on the right to navigate to our documentation and screenshots.
+Please use the sidebar on the right to navigate to our documentation and workflow screenshots.
 
 _This page is currently under construction._
 
