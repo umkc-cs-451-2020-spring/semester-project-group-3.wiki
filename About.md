@@ -1,5 +1,5 @@
 
-**Group 3** was formed on __February 12th 2020__ by Kendall Bingham with the task of completing a banking application for _Commerce Bank_. We based our communication and organization through _Slack_, _GitKraken_, and _Google Drive_ and we used _Github_ for versioning, issue tracking and documenting our progress. Without contributions from each individual member this project would not be what it is today.
+**Group 3** was formed on __February 12th 2020__ by Kendall Bingham with the task of completing a banking application for _Commerce Bank_. We based our communication and organization through _Slack_, _GitKraken_, and _Google Drive_ and we used _Github_ for versioning, issue tracking and documenting our progress. Through contributions by each group member we were able to build this application.
 
 ---
 
@@ -21,7 +21,7 @@
 
 * Organization Lead
 * Branch management
-* Login and authentication
+* Login validation and authentication
 
 ---
 
