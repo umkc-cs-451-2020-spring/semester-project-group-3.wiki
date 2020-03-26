@@ -24,4 +24,5 @@ Then navigate (cd) to the react-backend folder in the project directory, you run
 Starts the database server.<br/>
 Open [http://localhost:3001](http://localhost:3001) to view it in the browser.<br/>
 `back-end`<br/>
+<br/>
 The application is now ready for deployment.<br/>
