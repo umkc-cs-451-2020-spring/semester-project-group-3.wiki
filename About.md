@@ -9,8 +9,8 @@
 **Contributions**
 
 * Leadership
-* Database setup and integration
-* Project planning
+* Database Setup and Integration
+* Project Planning
 
 ---
 
@@ -21,7 +21,7 @@
 
 * Organization Lead
 * Branch management
-* Login validation and authentication
+* Login Validation and Authentication
 
 ---
 
@@ -29,7 +29,7 @@
 **Contributions**
 
 * Testing Lead
-* Testing plan
+* Testing Plan
 * Risk Management
 
 ---
@@ -38,8 +38,8 @@
 **Contributions**
 
 * Lead Developer
-* React and Redux setup
-* Home, transaction summary, dashboard, and notification pages
+* React and Redux Setup
+* Home, Transaction, Dashboard, and Notification Pages
 
 ---
 
