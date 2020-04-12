@@ -1,6 +1,6 @@
 ### `Login`
 
-![image](https://user-images.githubusercontent.com/37005498/79061857-dd013980-7c59-11ea-953c-1095607854de.png)
+![image](https://user-images.githubusercontent.com/37005498/79079357-31e19600-7cd4-11ea-9af8-62204cb441f6.png)
 
 ### `Dashboard`
 
