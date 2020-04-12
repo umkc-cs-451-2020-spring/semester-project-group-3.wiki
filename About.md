@@ -22,6 +22,8 @@
 * Organization Lead
 * Branch management
 * Login Validation and Authentication
+* Styling
+* Database Security and Hashing
 
 ---
 
