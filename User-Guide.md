@@ -1,7 +1,5 @@
 # Available Scripts
 
-## Installing dependencies
-
 ### Node
 
 Please refer to: https://nodejs.org/en/download/ for instructions on installing node.
@@ -15,7 +13,6 @@ In the project directory, you run:
 Then navigate (cd) to the react-backend folder in the project directory, and run `npm i` again.<br/>
 This is to install all of the necessary dependencies.
 
-## Starting the app
 In the project directory, you run:
 
 ### `npm start`
