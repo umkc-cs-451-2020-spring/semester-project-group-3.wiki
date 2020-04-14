@@ -13,6 +13,10 @@ In the project directory, you run:
 Then navigate (cd) to the react-backend folder in the project directory, and run `npm i` again.<br/>
 This is to install all of the necessary dependencies.
 
+
+***
+
+
 In the project directory, you run:
 
 ### `npm start`
