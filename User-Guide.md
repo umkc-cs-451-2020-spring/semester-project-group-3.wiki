@@ -1,5 +1,21 @@
 # Available Scripts
 
+## Installing dependencies
+
+### Node
+
+Please refer to: https://nodejs.org/en/download/ for instructions on installing node.
+
+### MySQL
+
+Please refer to: https://www.mysql.com/downloads/ for instructions on installing mysql.
+<br/><br/>
+In the project directory, you run:
+### `npm i`
+Then navigate (cd) to the react-backend folder in the project directory, and run `npm i` again.<br/>
+This is to install all of the necessary dependencies.
+
+## Starting the app
 In the project directory, you run:
 
 ### `npm start`
