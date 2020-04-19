@@ -5,7 +5,7 @@
 
 ## Project Manager
 
-### `Landon Volkmann`
+### [`Landon Volkmann`](https://github.com/lvolkmann)
 **Contributions**
 
 * Leadership
@@ -16,7 +16,7 @@
 
 ## Developers
 
-### `Samuel Feye`
+### [`Samuel Feye`](https://github.com/sfeye)
 **Contributions**
 
 * Organization Lead
@@ -27,7 +27,7 @@
 
 ---
 
-### `Reed Heinrich`
+### [`Reed Heinrich`](https://github.com/rlh4g9)
 **Contributions**
 
 * Testing Lead
@@ -36,7 +36,7 @@
 
 ---
 
-### `Connor Larson`
+### [`Connor Larson`](https://github.com/clarson1229)
 **Contributions**
 
 * Lead Developer
@@ -45,7 +45,7 @@
 
 ---
 
-### `Tayler Singleton`
+### [`Tayler Singleton`](https://github.com/tsingleton16)
 **Contributions**
 
 * Documentation Lead
