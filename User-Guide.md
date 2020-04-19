@@ -4,20 +4,16 @@
 
 Please refer to: https://nodejs.org/en/download/ for instructions on installing node.
 
-### MySQL
-
-Please refer to: https://www.mysql.com/downloads/ for instructions on installing mysql.
-<br/><br/>
-In the project directory, you run:
+In the _project directory_, you run:
 ### `npm i`
-Then navigate (cd) to the react-backend folder in the project directory, and run `npm i` again.<br/>
+Then navigate (cd) to the _react-backend_ folder within the _project directory_, and run `npm i` again.<br/>
 This is to install all of the necessary dependencies.
 
 
 ***
 
 
-In the project directory, you run:
+In the _project directory_, you run:
 
 ### `npm start`
 
@@ -34,7 +30,7 @@ The build is minified and the filenames include the hashes.<br/>
 `optional`
 `front-end`
 
-Then navigate (cd) to the react-backend folder in the project directory, you run:
+Then navigate (cd) to the _react-backend_ folder in the project directory, you run:
 
 ### `npm start`
 
