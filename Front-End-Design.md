@@ -4,8 +4,10 @@
 
 ### `Dashboard`
 
-![image](https://user-images.githubusercontent.com/37005498/78502324-3f23e100-7726-11ea-8976-b9b5697fe340.png)
+![image](https://user-images.githubusercontent.com/37005498/79759236-0b2eeb00-82e4-11ea-8924-74c0f8a1f6f5.png)
 
 ### `Transactions`
+
+![image](https://user-images.githubusercontent.com/37005498/79759311-200b7e80-82e4-11ea-97a5-a9fcd70c31a6.png)
 
 ### `Notification Settings`
