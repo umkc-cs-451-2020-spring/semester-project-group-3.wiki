@@ -1,6 +1,8 @@
 ## Estimated Effort
   Google [spreadsheet](https://docs.google.com/spreadsheets/d/1qcJUKvwr_ED3Nfd1yTUj-mX6-zs104LQtND9ph31_BE/edit?usp=sharing)
 
+![image](https://user-images.githubusercontent.com/37005498/79813031-2596b200-8340-11ea-9afb-4cc5baaa2523.png)
+
 ## Issue Tracking
 GitKraken Glo Kanban [Board](https://app.gitkraken.com/glo/board/XkmNbHV7egARLGI1)
 
