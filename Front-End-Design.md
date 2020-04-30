@@ -11,3 +11,5 @@
 ![image](https://user-images.githubusercontent.com/37005498/79759311-200b7e80-82e4-11ea-97a5-a9fcd70c31a6.png)
 
 ### `Notification Settings`
+
+![image](https://user-images.githubusercontent.com/37005498/80758491-507cc500-8afb-11ea-99fc-797d8ffee6e7.png)
