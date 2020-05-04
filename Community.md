@@ -17,8 +17,3 @@
 * Brief Description of this Pull Request
 * Screenshots of important graphical updates
 * Associated Glo Cards
-
-## Documentation
-
-* Push directly to `master` in the documentation folder
-* Create a descriptive folder to easily identify new documents by 
