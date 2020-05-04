@@ -50,6 +50,5 @@
 
 * Documentation Lead
 * Requirements Engineer
-* 
 
 ---
