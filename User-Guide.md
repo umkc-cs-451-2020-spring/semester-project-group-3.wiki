@@ -2,18 +2,20 @@
 
 ### Node
 
-Please refer to: https://nodejs.org/en/download/ for instructions on installing node.
+Please refer to: https://nodejs.org/en/download/ for instructions on installing node.<br/>
+To make contributions you may need to download and install MySQL here is a [link](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) on how to do that.<br/>
+Now clone this repository and open in VSCode, information on downloading and installing this can be found [here](https://code.visualstudio.com/download).
 
-In the _project directory_, you run:
+Open a terminal window and in the _project directory_, you need to run:
 ### `npm i`
-Then navigate (cd) to the _react-backend_ folder within the _project directory_, and run `npm i` again.<br/>
-This is to install all of the necessary dependencies.
+Open another terminal and navigate (cd) to the _react-backend_ folder within the _project directory_, and run `npm i` again.<br/>
+This is to install all of the necessary dependencies. This may take a couple of minutes.
 
 
 ***
 
 
-In the _project directory_, you run:
+Back in the _project directory_ terminal window, you run:
 
 ### `npm start`
 
@@ -29,8 +31,8 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.<br/>
 `optional`
 `front-end`
-
-Then navigate (cd) to the _react-backend_ folder in the project directory, you run:
+<br/><br/>
+Then back to the  _react-backend_ terminal window (if you closed this then open new terminal cd to react-backend), you run:
 
 ### `npm start`
 
