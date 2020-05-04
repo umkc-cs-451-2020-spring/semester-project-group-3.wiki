@@ -3,8 +3,8 @@
 ### Node
 
 Please refer to: https://nodejs.org/en/download/ for instructions on installing node.<br/>
-To make contributions you may need to download and install MySQL here is a [link](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) on how to do that.<br/>
-Now clone this repository and open in VSCode, information on downloading and installing this can be found [here](https://code.visualstudio.com/download).
+To make contributions you may need to download and install MySQL here is a [link](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) on how to.<br/>
+Now clone this repository and open in VSCode, info on downloading and installing this can be found [here](https://code.visualstudio.com/download).
 
 Open a terminal window and in the _project directory_, you need to run:
 ### `npm i`
