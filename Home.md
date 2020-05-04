@@ -1,6 +1,6 @@
 ### Welcome to our wiki!
 
-The sidebar on the right to can be used to navigate to our design and documentation.
+The sidebar on the right to can be used to navigate to our design and documentation info.
 
 ---
 | About | User Guide | Architecture | Community | Testing Plan |
