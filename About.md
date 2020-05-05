@@ -8,9 +8,10 @@
 ### [`Landon Volkmann`](https://github.com/lvolkmann)
 **Contributions**
 
-* Leadership
+* Leadership and Communication
 * Database Setup and Integration
 * Project Planning
+* Notifications table, triggered notification history
 
 ---
 
@@ -20,35 +21,30 @@
 **Contributions**
 
 * Organization Lead
-* Branch management
-* Login Validation and Authentication
-* Styling
-* Database Security and Hashing
+* Login Page, Validation and Authentication
+* Add transaction, signup, forgot password mailer, and export to CSV functionality
+* Database security and password hashing 
 
 ---
 
 ### [`Reed Heinrich`](https://github.com/rlh4g9)
 **Contributions**
 
-* Testing Lead
-* Testing Plan
-* Risk Management
+* Testing
 
 ---
 
 ### [`Connor Larson`](https://github.com/clarson1229)
 **Contributions**
 
-* Lead Developer
 * React and Redux Setup
-* Home, Transaction, Dashboard, and Notification Pages
+* Transaction, and Notification Settings Pages
 
 ---
 
 ### [`Tayler Singleton`](https://github.com/tsingleton16)
 **Contributions**
 
-* Documentation Lead
-* Requirements Engineer
+* Documentation
 
 ---
