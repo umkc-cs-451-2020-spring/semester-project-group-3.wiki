@@ -8,9 +8,9 @@
 ### [`Landon Volkmann`](https://github.com/lvolkmann)
 **Contributions**
 
-* Leadership and Communication
-* Database Setup and Integration
-* Project Planning
+* Leadership and communication
+* Database setup and integration
+* Project planning
 * Notifications table, triggered notification history
 
 ---
@@ -20,8 +20,8 @@
 ### [`Samuel Feye`](https://github.com/sfeye)
 **Contributions**
 
-* Organization Lead
-* Login Page, Validation and Authentication
+* Organization lead
+* Login Page, validation and authentication
 * Add transaction, signup, forgot password mailer, and export to CSV functionality
 * Database security and password hashing 
 
@@ -37,7 +37,7 @@
 ### [`Connor Larson`](https://github.com/clarson1229)
 **Contributions**
 
-* React and Redux Setup
+* React and Redux setup
 * Transaction, and Notification Settings Pages
 
 ---
